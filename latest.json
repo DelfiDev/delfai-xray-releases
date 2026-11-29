@@ -1,9 +1,9 @@
 {
-  "version": "0.22.1",
-  "file": "xray-0.22.1.tar.gz",
-  "sha256": "6c1fda51dbfaa1a7db0f178a2ed944cb7b9e5466f1beed67768314347ec5dfb2",
-  "size": 4519733,
-  "sig": "a8wOqi46nOU/r3Z3RaZYfNwkwthKvLD7YXR0UZSByJlyXIUNQRqV2Id9WVXHS5xmqIYdc99S9/bLSEnHcZECDw==",
-  "notes": "Any ticker now works with your broker connected: add TGT, LULU or any real stock to your watchlist, chart it, and see its Gamma Core. Shows Loading while it pulls data and a clear message if a ticker isn't found.",
-  "date": "2026-11-23T06:35:50.760Z"
+  "version": "0.23.0",
+  "file": "xray-0.23.0.tar.gz",
+  "sha256": "3af2e0efaf3eacf21fece2d8314e70bae3bd1db36ecb7f18b5b8c2de92b152b6",
+  "size": 4526867,
+  "sig": "rIHv/vGsJLV+X2d5Bmc5tmfwXuYXlx+Hp8Rrc1YpxBW8S19NBylo8CO+x9p/w9bdCjALATMTz+hlP0WKsjQpBQ==",
+  "notes": "Time & Sales: every print for the stock on your chart (Dashboard) and the contract on your premium chart (Watchlist, next to the order book), live from Webull or Schwab, with at-ask vs at-bid volume, VWAP and big-print filter. Both are My Layout widgets. Money map: new MM dead zone band, volume split around the peak money line, refreshes about every 15 seconds. Plus everything from 0.22.1: any real ticker works with a broker connected.",
+  "date": "2026-11-29T05:40:44.515Z"
 }
