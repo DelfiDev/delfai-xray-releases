@@ -1,9 +1,9 @@
 {
-  "version": "0.24.0",
-  "file": "xray-0.24.0.tar.gz",
-  "sha256": "b8fef6ff982f8a33495651f00964583085b008c1d833b67d4fbab3dffe8394f5",
-  "size": 4529303,
-  "sig": "8g80ah/fEwYsieCMepQwuk9RXCMfikq0znUuNvIRk0vQD6eYtn1BMbJbnih8ZJmyrr6sJqSJnIrqwpyrDcUiAQ==",
-  "notes": "DELFI STRIKE: new tab in the sidebar, coming soon. An options bot that preps before the open, manages the trade and has a one-click kill switch. Being tested now, watch the Delfi Discord for the release.",
-  "date": "2026-12-03T17:24:37.006Z"
+  "version": "0.24.1",
+  "file": "xray-0.24.1.tar.gz",
+  "sha256": "61f83f20ee2c61617797171ae06f4df5ea51403e26e18e1e204b260d6d2552e7",
+  "size": 4528786,
+  "sig": "LQExGrWEmueKjmRgeM5apwgijlrxMq/DDT2wRgE7+6TAjw2uBesI5lNql64qduCTuejDzph7RRaqIanoBvOpDw==",
+  "notes": "DELFI STRIKE starts silently inside X-ray, no PowerShell window",
+  "date": "2026-12-03T18:34:07.901Z"
 }
