@@ -1,9 +1,9 @@
 {
-  "version": "0.23.0",
-  "file": "xray-0.23.0.tar.gz",
-  "sha256": "3af2e0efaf3eacf21fece2d8314e70bae3bd1db36ecb7f18b5b8c2de92b152b6",
-  "size": 4526867,
-  "sig": "rIHv/vGsJLV+X2d5Bmc5tmfwXuYXlx+Hp8Rrc1YpxBW8S19NBylo8CO+x9p/w9bdCjALATMTz+hlP0WKsjQpBQ==",
-  "notes": "Time & Sales: every print for the stock on your chart (Dashboard) and the contract on your premium chart (Watchlist, next to the order book), live from Webull or Schwab, with at-ask vs at-bid volume, VWAP and big-print filter. Both are My Layout widgets. Money map: new MM dead zone band, volume split around the peak money line, refreshes about every 15 seconds. Plus everything from 0.22.1: any real ticker works with a broker connected.",
-  "date": "2026-11-29T05:40:44.515Z"
+  "version": "0.24.0",
+  "file": "xray-0.24.0.tar.gz",
+  "sha256": "b8fef6ff982f8a33495651f00964583085b008c1d833b67d4fbab3dffe8394f5",
+  "size": 4529303,
+  "sig": "8g80ah/fEwYsieCMepQwuk9RXCMfikq0znUuNvIRk0vQD6eYtn1BMbJbnih8ZJmyrr6sJqSJnIrqwpyrDcUiAQ==",
+  "notes": "DELFI STRIKE: new tab in the sidebar, coming soon. An options bot that preps before the open, manages the trade and has a one-click kill switch. Being tested now, watch the Delfi Discord for the release.",
+  "date": "2026-12-03T17:24:37.006Z"
 }
